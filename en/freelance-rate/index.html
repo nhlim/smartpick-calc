@@ -115,7 +115,7 @@
   .mny-row input{width:132px;flex:0 0 auto;font:inherit;font-size:17px;font-weight:800;text-align:right;border:0;background:transparent;color:var(--ink);font-variant-numeric:tabular-nums;padding:0}
   .mny-row.primary input{font-size:20px}
   .mny-row input:focus{outline:none}
-  .mny-row .unit{font-size:13px;font-weight:700;color:var(--sub);flex:0 0 auto}
+  .mny-row .unit{font-size:14px;font-weight:800;color:var(--sub);flex:0 0 auto;margin-right:2px}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .fld{display:flex;flex-direction:column;gap:5px}
   .fld label{font-size:12px;font-weight:700;color:var(--sub);padding-left:2px}
@@ -221,8 +221,8 @@
 
     <div class="mny-row primary">
       <label for="target">Target annual net income<small>After tax — what you want to keep</small></label>
-      <input type="number" id="target" value="80000" min="0" max="10000000" step="1000" inputmode="decimal">
       <span class="unit">$</span>
+      <input type="number" id="target" value="80000" min="0" max="10000000" step="1000" inputmode="decimal">
     </div>
 
     <div class="mny-row">
@@ -233,8 +233,8 @@
 
     <div class="mny-row">
       <label for="expenses">Annual business expenses<small>Software, hardware, insurance, accounting…</small></label>
-      <input type="number" id="expenses" value="12000" min="0" max="10000000" step="500" inputmode="decimal">
       <span class="unit">$</span>
+      <input type="number" id="expenses" value="12000" min="0" max="10000000" step="500" inputmode="decimal">
     </div>
 
     <div class="two" style="margin-top:8px">
