@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compound Interest Calculator | Monthly Contributions</title>
+<meta name="description" content="Enter an initial investment, monthly contribution, annual rate, compounding frequency and years to see the future value, interest earned and a year-by-year growth table.">
+<meta name="keywords" content="compound interest calculator, investment calculator, monthly contribution calculator, future value calculator, interest earned, compounding frequency, retirement savings calculator, year by year growth">
+<meta name="author" content="SmartPick Living Lab">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://smartpick-calc.pages.dev/en/compound-interest/">
+<meta name="theme-color" content="#0d2a4a">
+<meta name="format-detection" content="telephone=no">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SmartPick Calculators">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Compound Interest &amp; Investment Calculator">
+<meta property="og:description" content="See what your initial investment and monthly contributions could grow to, with a year-by-year breakdown of contributions and interest.">
+<meta property="og:url" content="https://smartpick-calc.pages.dev/en/compound-interest/">
+<meta property="og:image" content="https://smartpick-calc.pages.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Compound interest calculator preview image">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Compound Interest &amp; Investment Calculator">
+<meta name="twitter:description" content="Initial investment + monthly contributions, compounded monthly, quarterly or annually.">
+<meta name="twitter:image" content="https://smartpick-calc.pages.dev/og.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2a4a'/%3E%3Crect x='16' y='13' width='32' height='38' rx='6' fill='%23ffb020'/%3E%3Crect x='21' y='19' width='22' height='9' rx='2' fill='%230d2a4a'/%3E%3Ccircle cx='24' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='32' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='40' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='24' cy='44' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='32' cy='44' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='40' cy='44' r='3' fill='%230d2a4a'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2a4a'/%3E%3Crect x='16' y='13' width='32' height='38' rx='6' fill='%23ffb020'/%3E%3Crect x='21' y='19' width='22' height='9' rx='2' fill='%230d2a4a'/%3E%3Ccircle cx='24' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='32' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='40' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='24' cy='44' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='32' cy='44' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='40' cy='44' r='3' fill='%230d2a4a'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Compound Interest & Investment Calculator",
+      "url": "https://smartpick-calc.pages.dev/en/compound-interest/",
+      "description": "Calculates the future value of an initial investment plus regular monthly contributions with monthly, quarterly or annual compounding, and shows total contributions, interest earned and a year-by-year table.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "SmartPick Living Lab", "url": "https://blog.naver.com/smartpickkr" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is compound interest?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Compound interest is interest paid on both your original money and on interest you have already earned. Each period, the interest is added to the balance, so the next period's interest is calculated on a larger amount. Over long periods this snowball effect matters far more than the headline rate." }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I compound?",
+          "acceptedAnswer": { "@type": "Answer", "text": "More frequent compounding gives a slightly higher effective return for the same stated annual rate. Monthly compounding is the usual assumption for savings and investment accounts; quarterly and annual options are included so you can match your account's terms. The difference between monthly and annual compounding at 7% is about 0.23 percentage points a year." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator include taxes and fees?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. It shows pre-tax growth with no fund fees, account fees or inflation adjustment. Real returns are lower by whatever fees and taxes apply to your account, and inflation reduces what the final balance can buy." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are contributions added at the start or the end of each month?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Contributions are added at the end of each month, which is the conservative assumption: a contribution made at the end of a month earns interest from the following month. Contributing at the start of the month would produce a slightly higher result." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#eef3f9;--card:#fff;--ink:#0f2033;--ink-2:#33475e;--sub:#64788e;--line:#e2e9f2;
+    --brand:#155e9c;--brand-2:#0d2a4a;--gold:#c98a14;--gold-deep:#8a5c05;--gold-soft:#fff6e2;
+    --ok:#0f7a55;--ok-soft:#e6f6ef;--warn-soft:#ffede4;--radius:18px;
+    --shadow:0 1px 2px rgba(15,32,51,.05),0 8px 24px -12px rgba(15,32,51,.18);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;padding:0 0 env(safe-area-inset-bottom);
+    background:radial-gradient(1200px 400px at 50% -160px,#e6edf7 0,rgba(230,237,247,0) 70%),var(--bg);
+    color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;line-height:1.55;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:560px;margin:0 auto;padding:0 16px 40px}
+  a{color:var(--brand)}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:560px;margin:0 auto;padding:12px 16px 0;font-size:12.5px;font-weight:700}
+  .topbar a{display:inline-flex;align-items:center;gap:5px;text-decoration:none;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 11px;box-shadow:var(--shadow)}
+  .topbar a.ko{color:#8a5c05;border-color:#f0dcae;background:#fffaf0}
+  header.top{text-align:center;padding:14px 0 18px}
+  .eyebrow{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);color:var(--gold-deep);font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px;box-shadow:var(--shadow)}
+  h1{font-size:26px;line-height:1.28;letter-spacing:-.03em;margin:14px 0 8px;font-weight:800}
+  h1 .bolt{color:var(--gold)}
+  header.top p.lead{margin:0;color:var(--sub);font-size:14.5px}
+
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 18px 20px;margin:0 0 14px;border:1px solid rgba(255,255,255,.7)}
+  .card-h{display:flex;align-items:center;gap:9px;margin:0 0 14px}
+  .step{flex:0 0 auto;width:23px;height:23px;border-radius:8px;background:var(--brand-2);color:#fff;font-size:12.5px;font-weight:800;display:grid;place-items:center}
+  .card-h h2{font-size:16.5px;margin:0;font-weight:750;letter-spacing:-.02em}
+  .card-h .hint{margin-left:auto;font-size:12px;color:var(--sub)}
+
+  .mny-row{display:flex;align-items:center;gap:8px;background:#f8fafd;border:1.5px solid #dbe4ef;border-radius:14px;padding:11px 13px;margin-bottom:8px}
+  .mny-row:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(21,94,156,.1)}
+  .mny-row.primary{background:#fff;border-color:#cfdbe8}
+  .mny-row label{font-size:13.5px;font-weight:650;color:var(--ink-2);flex:1 1 auto;min-width:0;line-height:1.35}
+  .mny-row label small{display:block;font-size:11px;font-weight:500;color:var(--sub);margin-top:1px}
+  .mny-row input,.mny-row select{width:132px;flex:0 0 auto;font:inherit;font-size:17px;font-weight:800;text-align:right;border:0;background:transparent;color:var(--ink);font-variant-numeric:tabular-nums;padding:0}
+  .mny-row select{width:150px;font-size:14.5px;text-align:right}
+  .mny-row.primary input{font-size:20px}
+  .mny-row input:focus,.mny-row select:focus{outline:none}
+  .mny-row .unit{font-size:13px;font-weight:700;color:var(--sub);flex:0 0 auto}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .fld{display:flex;flex-direction:column;gap:5px}
+  .fld label{font-size:12px;font-weight:700;color:var(--sub);padding-left:2px}
+  .fld input,.fld select{font-family:inherit;font-size:14.5px;font-weight:700;color:var(--ink);background:#f8fafd;border:1.5px solid #cfdbe8;border-radius:12px;padding:11px 9px;width:100%;font-variant-numeric:tabular-nums}
+  .fld input:focus,.fld select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(21,94,156,.12)}
+
+  .card.result{padding:0;overflow:hidden;border:none;box-shadow:0 12px 34px -14px rgba(13,42,74,.45)}
+  .res-head{background:linear-gradient(150deg,#0d2a4a 0%,#1b5d8f 60%,#0f6b5c 130%);color:#fff;padding:20px 20px 22px;position:relative;overflow:hidden}
+  .res-head::after{content:"";position:absolute;right:-40px;top:-50px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,60,.34),rgba(255,196,60,0) 70%)}
+  .res-head .cap{font-size:13px;font-weight:650;color:#b9d2ea;position:relative;z-index:1;margin:0}
+  .res-head .amount{display:flex;align-items:baseline;gap:3px;margin:6px 0 2px;position:relative;z-index:1}
+  .res-head .amount output{font-size:42px;font-weight:850;letter-spacing:-.045em;line-height:1.05;font-variant-numeric:tabular-nums}
+  .res-head .amount .cur{font-size:17px;font-weight:700;color:#ecdcc0}
+  .res-head .sub{font-size:12.5px;color:#c9d5e2;position:relative;z-index:1;margin:0}
+  .tier-badge{display:inline-flex;align-items:center;gap:6px;margin-top:12px;position:relative;z-index:1;font-size:12.5px;font-weight:750;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.16);color:#fff5e2;border:1px solid rgba(255,255,255,.24)}
+  .res-body{padding:18px 20px 20px;background:#fff}
+
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+  .stat{background:#f7fafd;border:1px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center}
+  .stat .k{font-size:11.5px;color:var(--sub);font-weight:600}
+  .stat .v{font-size:14.5px;font-weight:800;letter-spacing:-.03em;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .stat.key{background:var(--gold-soft);border-color:#f0dcae}
+  .stat.key .v{color:var(--gold-deep)}
+
+  .bar{display:flex;height:16px;border-radius:999px;overflow:hidden;background:#e9eff7;margin:2px 0 6px}
+  .bar i{display:block;height:100%}
+  .bar .p{background:#1b5d8f}
+  .bar .i{background:#ffb020}
+  .legend{display:flex;justify-content:space-between;font-size:11.5px;color:var(--sub);margin:0 2px 12px}
+  .legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;vertical-align:middle}
+  .legend .lp::before{background:#1b5d8f}
+  .legend .li::before{background:#ffb020}
+
+  .tip{display:flex;gap:9px;align-items:flex-start;background:var(--ok-soft);border-radius:12px;padding:11px 12px;font-size:13px;color:#0b5c41;line-height:1.5;margin:0 0 4px}
+  .tip .ico{flex:0 0 auto;font-size:14px;line-height:1.35}
+  .tip b{font-variant-numeric:tabular-nums}
+
+  .scroll{max-height:380px;overflow:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;margin-top:12px}
+  table.sch{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+  table.sch th{position:sticky;top:0;background:#f4f8fc;color:var(--sub);font-size:11px;font-weight:750;padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);z-index:1}
+  table.sch th:first-child,table.sch td:first-child{text-align:left;padding-left:10px}
+  table.sch td{padding:7px 6px;border-bottom:1px solid #f2f6fb;text-align:right}
+  table.sch tr:last-child td{border-bottom:none}
+
+  .faq details{border-bottom:1px solid var(--line);padding:11px 0}
+  .faq details:last-of-type{border-bottom:none}
+  .faq summary{cursor:pointer;font-size:14px;font-weight:700;letter-spacing:-.01em;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"Q";flex:0 0 auto;color:var(--brand);font-weight:850}
+  .faq p{margin:8px 0 0 22px;font-size:13px;color:var(--ink-2);line-height:1.62}
+
+  .basis{font-size:12.5px;color:var(--ink-2);line-height:1.7}
+  .basis h3{font-size:13px;margin:14px 0 6px;color:var(--ink)}
+  .basis h3:first-child{margin-top:0}
+  .basis ul{margin:0;padding-left:16px}
+  .basis li{margin:3px 0}
+  .basis code{background:#f2f6fb;border-radius:5px;padding:1px 5px;font-size:11.5px}
+
+  .rel{margin:0 0 14px}
+  .rel h2{font-size:15px;margin:0 0 10px;letter-spacing:-.01em}
+  .rellist{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+  .rellist a{display:flex;align-items:center;gap:10px;padding:12px 13px;border-radius:13px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none}
+  .rellist .ico{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#f2f6fb;font-size:16px}
+  .rellist b{display:block;font-size:13.5px;font-weight:750;color:var(--ink)}
+  .rellist small{display:block;font-size:11.5px;color:var(--sub)}
+  .rellist .arrow{margin-left:auto;color:#a6b4c6}
+
+  .hub{background:linear-gradient(150deg,#0d2a4a,#155e9c);color:#fff;border:none}
+  .hub h2{font-size:16px;margin:0 0 6px}
+  .hub p{margin:0;font-size:13px;color:#c7dcef;line-height:1.6}
+  .hub a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;margin-top:14px;background:#ffb020;color:#3b2300;text-decoration:none;border-radius:13px;font-size:15.5px;font-weight:800;box-shadow:0 6px 16px -6px rgba(0,0,0,.5)}
+  .hub a span{font-weight:600}
+  .hub a.ghost{background:transparent;color:#dbeaf7;border:1px solid rgba(255,255,255,.35);box-shadow:none;min-height:44px;font-size:13.5px}
+
+  footer.legal{text-align:center;font-size:11.5px;color:#93a5b8;margin-top:22px;line-height:1.7}
+  footer.legal a{color:#7d93a9;text-decoration:none}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  @media (max-width:420px){
+    .card-h .hint{display:none}
+    .res-head .amount output{font-size:36px}
+    .mny-row input{width:118px}
+    .mny-row select{width:132px;font-size:13.5px}
+    .stat .v{font-size:13px}
+  }
+  @media (max-width:360px){
+    h1{font-size:23px}
+    .res-head .amount output{font-size:31px}
+    .mny-row input{width:104px;font-size:15px}
+    .mny-row.primary input{font-size:17px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a href="/en/"><span aria-hidden="true">←</span> All calculators</a>
+  <a class="ko" href="/">한국어 계산기</a>
+</div>
+
+<div class="wrap">
+
+  <header class="top">
+    <span class="eyebrow">📈 Compound growth · USD</span>
+    <h1>Compound <span class="bolt">Interest</span> Calculator</h1>
+    <p class="lead">What your initial investment and monthly contributions<br>could grow to — with a year-by-year breakdown.</p>
+  </header>
+
+  <section class="card" aria-labelledby="h-in">
+    <div class="card-h">
+      <span class="step" aria-hidden="true">1</span>
+      <h2 id="h-in">Your numbers</h2>
+      <span class="hint">USD</span>
+    </div>
+
+    <div class="mny-row primary">
+      <label for="initial">Initial investment<small>Starting lump sum</small></label>
+      <input type="number" id="initial" value="10000" min="0" max="100000000" step="1000" inputmode="decimal">
+      <span class="unit">$</span>
+    </div>
+
+    <div class="mny-row">
+      <label for="monthly">Monthly contribution<small>Added at the end of each month</small></label>
+      <input type="number" id="monthly" value="500" min="0" max="1000000" step="50" inputmode="decimal">
+      <span class="unit">$</span>
+    </div>
+
+    <div class="mny-row">
+      <label for="rate">Annual interest rate<small>Nominal annual rate, before tax</small></label>
+      <input type="number" id="rate" value="7" min="0" max="100" step="0.1" inputmode="decimal">
+      <span class="unit">%</span>
+    </div>
+
+    <div class="two" style="margin-top:8px">
+      <div class="fld">
+        <label for="freq">Compounding</label>
+        <select id="freq">
+          <option value="12" selected>Monthly</option>
+          <option value="4">Quarterly</option>
+          <option value="1">Annually</option>
+        </select>
+      </div>
+      <div class="fld">
+        <label for="years">Years</label>
+        <input type="number" id="years" value="20" min="1" max="60" step="1" inputmode="numeric">
+      </div>
+    </div>
+    <p style="margin:10px 2px 0;font-size:11.5px;color:var(--sub);line-height:1.55">Enter 0 for the initial amount if you are only making monthly contributions. Contributions are assumed to be made at the end of each month.</p>
+  </section>
+
+  <section class="card result" aria-labelledby="h-res">
+    <div class="res-head">
+      <p class="cap" id="h-res">Future value</p>
+      <div class="amount">
+        <output id="fv" aria-live="polite">300,851</output>
+        <span class="cur">USD</span>
+      </div>
+      <p class="sub" id="resSub">After 20 years · $130,000 contributed</p>
+      <span class="tier-badge" id="badge">Interest earned $170,851</span>
+    </div>
+
+    <div class="res-body">
+      <div class="stats">
+        <div class="stat"><div class="k">Total contributed</div><div class="v" id="contribOut">$130,000</div></div>
+        <div class="stat"><div class="k">Interest earned</div><div class="v" id="intOut">$170,851</div></div>
+        <div class="stat key"><div class="k">Growth multiple</div><div class="v" id="multOut">2.31×</div></div>
+      </div>
+
+      <div class="bar" aria-hidden="true"><i class="p" id="barP" style="width:43%"></i><i class="i" id="barI" style="width:57%"></i></div>
+      <div class="legend"><span class="lp" id="legP">Contributions 43%</span><span class="li" id="legI">Interest 57%</span></div>
+
+      <p class="tip" id="tip"><span class="ico" aria-hidden="true">💡</span><span id="tipText">Roughly half of the final balance comes from interest alone.</span></p>
+
+      <div class="scroll">
+        <table class="sch" aria-label="Year by year growth">
+          <thead>
+            <tr><th scope="col">Year</th><th scope="col">Contributions</th><th scope="col">Interest</th><th scope="col">Balance</th></tr>
+          </thead>
+          <tbody id="schBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="rel" aria-labelledby="h-rel">
+    <h2 id="h-rel">Also useful</h2>
+    <ul class="rellist">
+      <li><a href="/en/freelance-rate/"><span class="ico" aria-hidden="true">🧑‍💻</span><span><b>Freelance Hourly Rate Calculator</b><small>What to charge for your target income</small></span><span class="arrow" aria-hidden="true">›</span></a></li>
+      <li><a href="/en/loan-payment/"><span class="ico" aria-hidden="true">🏦</span><span><b>Loan &amp; Mortgage Payment Calculator</b><small>Monthly payment and extra-payment savings</small></span><span class="arrow" aria-hidden="true">›</span></a></li>
+      <li><a href="/en/"><span class="ico" aria-hidden="true">🧮</span><span><b>All English calculators</b><small>Back to the hub</small></span><span class="arrow" aria-hidden="true">›</span></a></li>
+    </ul>
+  </section>
+
+  <section class="card faq" aria-labelledby="h-faq">
+    <div class="card-h"><span class="step" aria-hidden="true">Q</span><h2 id="h-faq">Frequently asked</h2></div>
+    <details>
+      <summary>What is compound interest?</summary>
+      <p>Interest paid on both your original money and on interest you have already earned. Each period the interest is added to the balance, so the next period's interest is calculated on a larger amount. Over long periods this snowball effect matters far more than a small difference in the rate.</p>
+    </details>
+    <details>
+      <summary>How much does compounding frequency matter?</summary>
+      <p>For the same stated annual rate, more frequent compounding gives a slightly higher effective return. At 7%, monthly compounding gives an effective annual rate of about 7.23% versus 7.00% with annual compounding — small in one year, meaningful over decades.</p>
+    </details>
+    <details>
+      <summary>Are contributions added at the start or end of the month?</summary>
+      <p>At the end of each month, which is the conservative assumption: a contribution made at month-end earns interest from the following month. Adding contributions at the start of the month would give a slightly higher result.</p>
+    </details>
+    <details>
+      <summary>Does this include taxes, fees and inflation?</summary>
+      <p>No. The result is pre-tax, with no fund or account fees and no inflation adjustment. Fees of 1% a year, or inflation of 3% a year, can change the picture a lot over 20 years.</p>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="h-basis">
+    <div class="card-h"><span class="step" aria-hidden="true">i</span><h2 id="h-basis">Method and assumptions</h2></div>
+    <div class="basis">
+      <h3>How it is calculated</h3>
+      <p style="margin:0">The nominal annual rate is converted to an effective monthly rate that matches your compounding frequency: <code>r_m = (1 + r/n)^(n/12) − 1</code>. Then, for each month, the balance is multiplied by <code>(1 + r_m)</code> and the monthly contribution is added at the end.</p>
+      <h3>What is not included</h3>
+      <ul>
+        <li>Taxes on interest, dividends or capital gains</li>
+        <li>Fund expense ratios, advisory or account fees</li>
+        <li>Inflation — the final figure is in nominal dollars</li>
+        <li>Variable returns: real markets do not pay a smooth rate every year</li>
+      </ul>
+      <p style="margin:8px 0 0;color:var(--sub);font-size:12px">This is an educational estimate, not investment advice.</p>
+    </div>
+  </section>
+
+  <section class="card hub" aria-labelledby="h-hub">
+    <h2 id="h-hub">More SmartPick calculators</h2>
+    <p>Compound interest, freelance rates and loan payments — plus seven Korean-language calculators for 2026 tax and payroll rules.</p>
+    <a href="/en/">All English calculators <span aria-hidden="true">→</span></a>
+    <a class="ghost" href="/">한국어 계산기 7종 <span aria-hidden="true">→</span></a>
+  </section>
+
+  <footer class="legal">
+    <p>SmartPick Calculators · <a href="https://blog.naver.com/smartpickkr" target="_blank" rel="noopener">SmartPick Living Lab</a><br>
+    Estimates for information only. Nothing you type leaves your browser.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $=function(id){return document.getElementById(id);};
+
+  function money(n){
+    return Math.round(n).toLocaleString("en-US");
+  }
+  function compact(n){
+    var a=Math.abs(n);
+    if(a>=1000000) return "$"+(n/1000000).toFixed(a>=10000000?1:2)+"M";
+    if(a>=1000) return "$"+(n/1000).toFixed(a>=100000?0:1)+"k";
+    return "$"+money(n);
+  }
+
+  function calc(){
+    var initial=Math.max(0, Number($("initial").value)||0);
+    var monthly=Math.max(0, Number($("monthly").value)||0);
+    var annual=Math.max(0, Number($("rate").value)||0);
+    var n=Math.max(1, Number($("freq").value)||12);
+    var years=Math.min(Math.max(1, Math.round(Number($("years").value)||1)),60);
+
+    var periodic=annual/100/n;
+    var effectiveAnnual=Math.pow(1+periodic,n)-1;
+    var rm=Math.pow(1+effectiveAnnual,1/12)-1;
+
+    var balance=initial, contributed=initial, rows=[], totalInterest=0;
+    for(var y=1;y<=years;y++){
+      for(var m=0;m<12;m++){
+        var interest=balance*rm;
+        balance+=interest;
+        balance+=monthly;
+        contributed+=monthly;
+        totalInterest+=interest;
+      }
+      rows.push({year:y, contributed:contributed, interest:totalInterest, balance:balance});
+    }
+
+    var totalContrib=contributed;
+    var interest=balance-totalContrib;
+    var mult=totalContrib>0 ? balance/totalContrib : 0;
+
+    $("fv").textContent=money(balance);
+    $("resSub").textContent="After "+years+" years · $"+money(totalContrib)+" contributed";
+    $("badge").textContent="Interest earned $"+money(interest);
+    $("contribOut").textContent="$"+money(totalContrib);
+    $("intOut").textContent="$"+money(interest);
+    $("multOut").textContent=mult.toFixed(2)+"×";
+
+    var pPct=balance>0 ? totalContrib/balance*100 : 100;
+    $("barP").style.width=pPct.toFixed(1)+"%";
+    $("barI").style.width=(100-pPct).toFixed(1)+"%";
+    $("legP").textContent="Contributions "+Math.round(pPct)+"%";
+    $("legI").textContent="Interest "+Math.round(100-pPct)+"%";
+
+    if(annual<=0){
+      $("tipText").innerHTML="With a 0% rate the balance is simply your contributions — try 5–8% to see compounding at work.";
+    }else if(pPct<60){
+      $("tipText").innerHTML="Interest adds <b>$"+money(interest)+"</b> — more than your own contributions. Time is doing the heavy lifting here.";
+    }else{
+      $("tipText").innerHTML="Interest adds <b>$"+money(interest)+"</b>. Extend the years or raise the contribution to see how much faster it grows later.";
+    }
+
+    var h="";
+    for(var i=0;i<rows.length;i++){
+      h+="<tr><td>"+rows[i].year+"</td><td>$"+money(rows[i].contributed)+"</td><td>$"+money(rows[i].interest)+"</td><td><b>$"+money(rows[i].balance)+"</b></td></tr>";
+    }
+    $("schBody").innerHTML=h;
+  }
+
+  ["initial","monthly","rate","freq","years"].forEach(function(id){
+    $(id).addEventListener("input",calc);
+    $(id).addEventListener("change",calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
