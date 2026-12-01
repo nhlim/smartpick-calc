@@ -214,7 +214,9 @@
     .stat .v{font-size:13px}
   }
   @media (max-width:380px){
-    .stats .v{font-size:12.5px}
+    .stats{grid-template-columns:1fr 1fr}
+    .stat.key{grid-column:1 / -1}
+    .stats .v{font-size:13px}
     .stat .k{font-size:11px}
     .res-head .amount output{font-size:34px}
   }
