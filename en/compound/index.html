@@ -1,0 +1,1182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DCA &amp; Compound Interest Calculator | Monthly Investing, Goal &amp; DRIP</title>
+<meta name="description" content="See what monthly investing grows to after tax and inflation, work out the monthly contribution your goal needs, and project dividend reinvestment — with a year-by-year growth chart. Free, no sign-up.">
+<meta name="keywords" content="dca calculator, dollar cost averaging calculator, compound interest calculator, monthly investment calculator, investment goal calculator, required monthly contribution, dividend reinvestment calculator, DRIP calculator, dividend growth, inflation adjusted return, future value calculator">
+<meta name="author" content="SmartPick Living Lab">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://smartpick-calc.pages.dev/en/compound/">
+<link rel="alternate" hreflang="ko" href="https://smartpick-calc.pages.dev/compound/">
+<link rel="alternate" hreflang="en" href="https://smartpick-calc.pages.dev/en/compound/">
+<link rel="alternate" hreflang="ja" href="https://smartpick-calc.pages.dev/ja/compound/">
+<link rel="alternate" hreflang="zh-Hant" href="https://smartpick-calc.pages.dev/tw/compound/">
+<link rel="alternate" hreflang="x-default" href="https://smartpick-calc.pages.dev/en/compound/">
+<meta name="theme-color" content="#0d2a4a">
+<meta name="format-detection" content="telephone=no">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SmartPick Calculators">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="DCA &amp; Compound Growth Calculator">
+<meta property="og:description" content="Monthly investing with inflation and tax, the contribution your goal needs, and dividend reinvestment — one free calculator.">
+<meta property="og:url" content="https://smartpick-calc.pages.dev/en/compound/">
+<meta property="og:image" content="https://smartpick-calc.pages.dev/og-compound-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DCA and compound growth calculator preview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DCA &amp; Compound Growth Calculator">
+<meta name="twitter:description" content="What monthly investing grows to, the amount your goal needs, and what DRIP adds.">
+<meta name="twitter:image" content="https://smartpick-calc.pages.dev/og-compound-en.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2a4a'/%3E%3Crect x='16' y='13' width='32' height='38' rx='6' fill='%23ffb020'/%3E%3Crect x='21' y='19' width='22' height='9' rx='2' fill='%230d2a4a'/%3E%3Ccircle cx='24' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='32' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='40' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='24' cy='44' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='32' cy='44' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='40' cy='44' r='3' fill='%230d2a4a'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2a4a'/%3E%3Crect x='16' y='13' width='32' height='38' rx='6' fill='%23ffb020'/%3E%3Crect x='21' y='19' width='22' height='9' rx='2' fill='%230d2a4a'/%3E%3Ccircle cx='24' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='32' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='40' cy='36' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='24' cy='44' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='32' cy='44' r='3' fill='%230d2a4a'/%3E%3Ccircle cx='40' cy='44' r='3' fill='%230d2a4a'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "DCA & Compound Interest Calculator",
+      "url": "https://smartpick-calc.pages.dev/en/compound/",
+      "description": "Projects monthly investing after tax and inflation, solves the monthly contribution a savings goal requires, and models dividend reinvestment (DRIP) with a year-by-year chart.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "SmartPick Living Lab", "url": "https://blog.naver.com/smartpickkr" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is dollar-cost averaging better than a lump sum?",
+          "acceptedAnswer": { "@type": "Answer", "text": "In a market that rises most of the time, a lump sum usually ends up ahead because the money is invested for longer. DCA spreads the entry price and removes the risk of investing everything at a peak, which is why it suits people investing from monthly income. The right answer depends on your cash flow and how you would feel after a 30% drawdown." }
+        },
+        {
+          "@type": "Question",
+          "name": "What annual return should I assume?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Long-run global equity returns have been roughly 7-10% a year before inflation and fees, but any single 20-year window can be far from that. A planning range of 5-7% is common for a diversified portfolio after inflation. This calculator applies a constant return, so treat the result as a scenario, not a forecast." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the result include taxes, fees and inflation?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Taxes and inflation are included: the calculator applies the tax rate you enter to the gain at the end and divides the after-tax balance by inflation to show today's purchasing power. Fund expense ratios, advisory fees, trading commissions and state taxes are not deducted, and returns are assumed to be smooth." }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the required monthly contribution calculated?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It runs the same monthly simulation backwards: it finds the monthly amount whose after-tax balance at the end of the period equals your goal, then rounds up to the next $10. The result accounts for your current savings and the tax rate, so it is not just a simple annuity formula." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is DRIP and does reinvesting dividends matter?",
+          "acceptedAnswer": { "@type": "Answer", "text": "DRIP means dividend reinvestment: each dividend buys more shares instead of being paid out as cash. Those extra shares earn their own dividends, so the gap between reinvesting and taking the cash widens over time. The third tab shows both paths side by side, after dividend tax." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these results financial advice?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Every figure is an estimate from the assumptions on the screen. Markets do not deliver a steady rate, and sequence of returns, fees and taxes can change the outcome substantially. Use the calculator to compare plans, not to predict a balance." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "SmartPick Calculators", "item": "https://smartpick-calc.pages.dev/en/" },
+        { "@type": "ListItem", "position": 2, "name": "DCA & Compound Growth Calculator", "item": "https://smartpick-calc.pages.dev/en/compound/" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#eef3f9;--card:#fff;--ink:#0f2033;--ink-2:#33475e;--sub:#64788e;--line:#e2e9f2;
+    --brand:#155e9c;--brand-2:#0d2a4a;--gold:#ffb020;--gold-deep:#8a5c05;--gold-soft:#fff6e2;
+    --ok:#0f7a55;--ok-soft:#e6f6ef;--warn:#a5392b;--warn-soft:#fdeeec;--radius:18px;
+    --shadow:0 1px 2px rgba(15,32,51,.05),0 8px 24px -12px rgba(15,32,51,.18);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;padding:0 0 env(safe-area-inset-bottom);
+    background:radial-gradient(1200px 400px at 50% -160px,#e6edf7 0,rgba(230,237,247,0) 70%),var(--bg);
+    color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic","Hiragino Kaku Gothic ProN","Yu Gothic","Microsoft JhengHei","PingFang TC","Noto Sans CJK KR",sans-serif;
+    font-size:16px;line-height:1.55;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:600px;margin:0 auto;padding:0 16px 40px}
+  a{color:var(--brand)}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:600px;margin:0 auto;padding:11px 16px 0;font-size:12px;font-weight:700}
+  .langs{display:flex;gap:4px;flex-wrap:wrap}
+  .langs a{display:inline-flex;align-items:center;justify-content:center;min-height:29px;padding:4px 9px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink-2);text-decoration:none;box-shadow:var(--shadow);font-weight:700;line-height:1;white-space:nowrap}
+  .langs a.on{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+  .topbar .hub{display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 10px;box-shadow:var(--shadow);white-space:nowrap;font-size:11.5px}
+  header.top{text-align:center;padding:16px 0 14px}
+  .eyebrow{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);color:var(--gold-deep);font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;box-shadow:var(--shadow)}
+  h1{font-size:26px;line-height:1.28;letter-spacing:-.03em;margin:14px 0 8px;font-weight:800}
+  h1 em{font-style:normal;color:var(--gold-deep)}
+  header.top .lead{margin:0;color:var(--sub);font-size:14.5px}
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+  .chips li{padding:4px 9px;border-radius:999px;background:rgba(21,94,156,.07);border:1px solid #dbe6f2;font-size:11.5px;color:#3d5876}
+
+  /* tabs */
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;background:#dfe8f3;border:1px solid #d3dfec;border-radius:14px;padding:4px;margin:4px 0 14px}
+  .tabs button{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:5px;min-height:48px;padding:5px 4px;border:0;border-radius:11px;background:transparent;color:var(--ink-2);font:inherit;font-size:12.5px;font-weight:750;line-height:1.25;cursor:pointer;letter-spacing:-.02em}
+  .tabs button b{font-size:11px;font-weight:800;color:var(--sub);line-height:1}
+  .tabs button[aria-selected="true"]{background:#fff;color:var(--brand-2);box-shadow:0 2px 6px rgba(15,32,51,.12)}
+  .tabs button[aria-selected="true"] b{color:var(--brand)}
+  .panel[hidden]{display:none}
+
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 18px 20px;margin:0 0 14px;border:1px solid rgba(255,255,255,.7)}
+  .card-h{display:flex;align-items:center;gap:9px;margin:0 0 14px}
+  .step{flex:0 0 auto;width:23px;height:23px;border-radius:8px;background:var(--brand-2);color:#fff;font-size:12.5px;font-weight:800;display:grid;place-items:center}
+  .card-h h2{font-size:16.5px;margin:0;font-weight:750;letter-spacing:-.02em}
+  .card-h .hint{margin-left:auto;font-size:12px;color:var(--sub)}
+
+  .mny-row{display:flex;align-items:center;gap:8px;background:#f8fafd;border:1.5px solid #dbe4ef;border-radius:14px;padding:11px 13px;margin-bottom:8px}
+  .mny-row:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(21,94,156,.1)}
+  .mny-row.primary{background:#fff;border-color:#cfdbe8}
+  .mny-row label{font-size:13.5px;font-weight:650;color:var(--ink-2);flex:1 1 auto;min-width:0;line-height:1.35}
+  .mny-row label small{display:block;font-size:11px;font-weight:500;color:var(--sub);margin-top:1px}
+  .mny-row input{width:132px;flex:0 0 auto;font:inherit;font-size:17px;font-weight:800;text-align:right;border:0;background:transparent;color:var(--ink);font-variant-numeric:tabular-nums;padding:0}
+  .mny-row.primary input{font-size:19px}
+  .mny-row input:focus{outline:none}
+  .mny-row .unit{font-size:13.5px;font-weight:800;color:var(--sub);flex:0 0 auto;margin-left:-3px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .fld{display:flex;flex-direction:column;gap:5px}
+  .fld label{font-size:12px;font-weight:700;color:var(--sub);padding-left:2px}
+  .fld input,.fld select{font-family:inherit;font-size:14.5px;font-weight:700;color:var(--ink);background:#f8fafd;border:1.5px solid #cfdbe8;border-radius:12px;padding:11px 9px;width:100%;font-variant-numeric:tabular-nums}
+  .fld input:focus,.fld select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(21,94,156,.12)}
+  .fld .sub{font-size:10.5px;color:var(--sub);padding-left:2px;margin-top:-2px}
+
+  .switch{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:11px 13px;background:#f8fafd;border:1.5px solid #dbe4ef;border-radius:14px;cursor:pointer;font-size:13.5px;font-weight:700;color:var(--ink-2)}
+  .switch input{appearance:none;flex:0 0 auto;width:42px;height:24px;border-radius:999px;background:#c9d6e4;position:relative;margin:0;cursor:pointer;transition:background .15s}
+  .switch input::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+  .switch input:checked{background:var(--ok)}
+  .switch input:checked::after{transform:translateX(18px)}
+  .switch small{margin-left:auto;font-size:11px;font-weight:600;color:var(--sub)}
+
+  .limits{display:grid;gap:7px;margin-top:10px}
+  .lim{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:2px 8px;padding:9px 12px;border-radius:11px;background:#eef4fb;border:1px solid #dbe6f2;font-size:12px;color:#3d5876}
+  .lim b{font-size:13.5px;font-weight:800;color:var(--brand-2);font-variant-numeric:tabular-nums;text-align:right}
+  .lim em{grid-column:1 / -1;text-align:right;font-style:normal;font-size:11px;font-weight:700;color:var(--ok)}
+  .lim.over{background:var(--warn-soft);border-color:#f4d3cd}
+  .lim.over em{color:var(--warn)}
+  .presets{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+  .presets button{padding:7px 11px;border-radius:999px;border:1.5px solid #cfdbe8;background:#fff;color:var(--ink-2);font:inherit;font-size:12px;font-weight:750;cursor:pointer}
+  .presets button.on{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+  .presets span{align-self:center;font-size:11.5px;color:var(--sub);margin-right:2px}
+
+  .card.result{padding:0;overflow:hidden;border:none;box-shadow:0 12px 34px -14px rgba(13,42,74,.45)}
+  .res-head{background:linear-gradient(150deg,#0d2a4a 0%,#1b5d8f 60%,#0f6b5c 130%);color:#fff;padding:20px 20px 22px;position:relative;overflow:hidden}
+  .res-head::after{content:"";position:absolute;right:-40px;top:-50px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,60,.34),rgba(255,196,60,0) 70%)}
+  .res-head .cap{font-size:13px;font-weight:650;color:#b9d2ea;position:relative;z-index:1;margin:0}
+  .res-head .amount{margin:6px 0 2px;position:relative;z-index:1}
+  .res-head .amount output{font-size:clamp(26px,8.2vw,40px);font-weight:850;letter-spacing:-.045em;line-height:1.1;font-variant-numeric:tabular-nums;word-break:break-all}
+  .res-head .sub{font-size:12.5px;color:#c9d5e2;position:relative;z-index:1;margin:0}
+  .tier-badge{display:inline-flex;align-items:center;gap:6px;margin-top:11px;position:relative;z-index:1;font-size:12.5px;font-weight:750;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.16);color:#fff5e2;border:1px solid rgba(255,255,255,.24)}
+  .res-body{padding:18px 20px 20px;background:#fff}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px;margin:0 0 14px}
+  .stat{background:#f7fafd;border:1px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center}
+  .stat .k{font-size:11.5px;color:var(--sub);font-weight:600}
+  .stat .v{font-size:14px;font-weight:800;letter-spacing:-.03em;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .stat.key{background:var(--gold-soft);border-color:#f0dcae}
+  .stat.key .v{color:var(--gold-deep)}
+
+  .bar{display:flex;height:16px;border-radius:999px;overflow:hidden;background:#e9eff7;margin:2px 0 6px}
+  .bar i{display:block;height:100%}
+  .bar .p{background:#1b5d8f}
+  .bar .i{background:#ffb020}
+  .legend{display:flex;justify-content:space-between;font-size:11.5px;color:var(--sub);margin:0 2px 12px}
+  .legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;vertical-align:middle}
+  .legend .lp::before{background:#1b5d8f}
+  .legend .li::before{background:#ffb020}
+  .legend .lr::before{background:#0f7a55}
+
+  .cmp{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+  .cmp li{display:block;padding:10px 12px;border-radius:11px;background:#f8fafd;border:1px solid var(--line);font-size:12.5px}
+  .cmp li.key{background:var(--gold-soft);border-color:#f0dcae}
+  .cmp .row{display:flex;align-items:baseline;gap:10px}
+  .cmp .lb{flex:1 1 auto;min-width:0;color:var(--ink-2);font-weight:700;line-height:1.35}
+  .cmp .lb small{display:block;font-weight:600;color:var(--sub);font-size:11px}
+  .cmp .vv{flex:0 0 auto;text-align:right;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+  .cmp .meta{display:block;margin-top:3px;font-size:11px;color:var(--sub);line-height:1.5;font-weight:600}
+
+  .tip{display:flex;gap:9px;align-items:flex-start;background:var(--ok-soft);border-radius:12px;padding:11px 12px;font-size:12.5px;color:#0b5c41;line-height:1.55;margin:0}
+  .tip .ico{flex:0 0 auto;font-size:14px;line-height:1.35}
+  .tip b{font-variant-numeric:tabular-nums}
+
+  .chart{position:relative;margin:2px 0 6px}
+  .chart svg{display:block;width:100%;height:auto;overflow:visible}
+  .legend2{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;color:var(--sub);margin:2px 2px 0}
+  .legend2 span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;vertical-align:middle;background:var(--c,#1b5d8f)}
+  .legend2 .ln::before{background:transparent;border-top:2px dashed var(--c,#0f7a55);border-radius:0;height:0;width:10px;vertical-align:2px}
+  .chart-note{font-size:11px;color:var(--sub);margin:8px 2px 0;line-height:1.55}
+
+  .scroll{max-height:380px;overflow:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px}
+  table.sch{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+  table.sch th{position:sticky;top:0;background:#f4f8fc;color:var(--sub);font-size:10.5px;font-weight:750;padding:8px 5px;text-align:right;border-bottom:1px solid var(--line);z-index:1;white-space:nowrap}
+  table.sch th:first-child,table.sch td:first-child{text-align:left;padding-left:9px}
+  table.sch td{padding:7px 5px;border-bottom:1px solid #f2f6fb;text-align:right;white-space:nowrap}
+  table.sch tr:last-child td{border-bottom:none}
+
+  .faq details{border-bottom:1px solid var(--line);padding:11px 0}
+  .faq details:last-of-type{border-bottom:none}
+  .faq summary{cursor:pointer;font-size:14px;font-weight:700;letter-spacing:-.01em;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"Q";flex:0 0 auto;color:var(--brand);font-weight:850}
+  .faq p{margin:8px 0 0 22px;font-size:13px;color:var(--ink-2);line-height:1.62}
+
+  .basis{font-size:12.5px;color:var(--ink-2);line-height:1.7}
+  .basis h3{font-size:13px;margin:14px 0 6px;color:var(--ink)}
+  .basis h3:first-child{margin-top:0}
+  .basis ul{margin:0;padding-left:16px}
+  .basis li{margin:3px 0}
+  .basis code{background:#f2f6fb;border-radius:5px;padding:1px 5px;font-size:11.5px}
+  .basis p{margin:0}
+
+  .rel{margin:0 0 14px}
+  .rel h2{font-size:15px;margin:0 0 10px;letter-spacing:-.01em}
+  .rellist{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+  .rellist a{display:flex;align-items:center;gap:10px;padding:12px 13px;border-radius:13px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none}
+  .rellist .ico{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#f2f6fb;font-size:16px}
+  .rellist b{display:block;font-size:13.5px;font-weight:750;color:var(--ink)}
+  .rellist small{display:block;font-size:11.5px;color:var(--sub)}
+  .rellist .arrow{margin-left:auto;color:#a6b4c6}
+
+  .hub{background:linear-gradient(150deg,#0d2a4a,#155e9c);color:#fff;border:none}
+  .hub h2{font-size:16px;margin:0 0 6px}
+  .hub p{margin:0;font-size:13px;color:#c7dcef;line-height:1.6}
+  .hub a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;margin-top:14px;background:#ffb020;color:#3b2300;text-decoration:none;border-radius:13px;font-size:15.5px;font-weight:800;box-shadow:0 6px 16px -6px rgba(0,0,0,.5)}
+  .hub a span{font-weight:600}
+  .hub a.ghost{background:transparent;color:#dbeaf7;border:1px solid rgba(255,255,255,.35);box-shadow:none;min-height:44px;font-size:13.5px}
+
+  footer.legal{text-align:center;font-size:11.5px;color:#93a5b8;margin-top:22px;line-height:1.7}
+  footer.legal a{color:#7d93a9;text-decoration:none}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  @media (max-width:480px){
+    .stats{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:420px){
+    .card-h .hint{display:none}
+    .mny-row input{width:116px}
+    .stat .v{font-size:13px}
+    .stat{min-width:0}
+    .cmp{font-size:12px}
+  }
+  @media (max-width:360px){
+    h1{font-size:23px}
+    .mny-row input{width:102px;font-size:15px}
+    .mny-row.primary input{font-size:17px}
+    .tabs button{font-size:11.5px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="langs">
+    <a href="/compound/" hreflang="ko" lang="ko">한국어</a>
+    <a class="on" href="/en/compound/" aria-current="page">EN</a>
+    <a href="/ja/compound/" hreflang="ja" lang="ja">日本語</a>
+    <a href="/tw/compound/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+  </div>
+  <a class="hub" href="/en/"><span aria-hidden="true">←</span> All calculators</a>
+</div>
+
+<div class="wrap">
+
+  <header class="top">
+    <span class="eyebrow">📈 DCA · Goal · Dividends</span>
+    <h1>DCA &amp; <em>compound growth</em> calculator</h1>
+    <p class="lead">Three views of one plan: what monthly investing grows to after tax and inflation,<br>the monthly amount your goal needs, and what reinvested dividends add.</p>
+    <ul class="chips">
+      <li>No sign-up</li>
+      <li>Nothing you type is sent</li>
+      <li>Taxable vs tax-free</li>
+      <li>Year-by-year chart</li>
+    </ul>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Calculator mode">
+    <button role="tab" id="t1" aria-controls="p1" aria-selected="true" data-panel="p1"><b>①</b>Monthly DCA</button>
+    <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" data-panel="p2"><b>②</b>Goal reverse</button>
+    <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" data-panel="p3"><b>③</b>Dividends</button>
+  </div>
+
+  <!-- ① Monthly DCA -->
+  <section class="panel" id="p1" role="tabpanel" aria-labelledby="t1">
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">1</span><h2>Your plan</h2><span class="hint">USD</span></div>
+
+      <div class="mny-row primary">
+        <label for="i1_init">Initial investment<small>Starting lump sum</small></label>
+        <span class="unit">$</span>
+        <input type="text" id="i1_init" data-money value="10000" autocomplete="off">
+      </div>
+
+      <div class="mny-row">
+        <label for="i1_month">Monthly contribution<small>Added at the end of each month</small></label>
+        <span class="unit">$</span>
+        <input type="text" id="i1_month" data-money value="500" autocomplete="off">
+      </div>
+
+      <div class="mny-row">
+        <label for="i1_rate">Expected annual return<small>Nominal, before tax and fees</small></label>
+        <input type="number" id="i1_rate" value="7" min="0" max="100" step="0.1" inputmode="decimal">
+        <span class="unit">%</span>
+      </div>
+
+      <div class="two" style="margin-top:8px">
+        <div class="fld">
+          <label for="i1_years">Years</label>
+          <input type="number" id="i1_years" value="20" min="1" max="60" step="1" inputmode="numeric">
+        </div>
+        <div class="fld">
+          <label for="i1_freq">Compounding</label>
+          <select id="i1_freq">
+            <option value="12" selected>Monthly</option>
+            <option value="4">Quarterly</option>
+            <option value="1">Annually</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="two" style="margin-top:8px">
+        <div class="fld">
+          <label for="i1_infl">Inflation</label>
+          <input type="number" id="i1_infl" value="3" min="0" max="30" step="0.1" inputmode="decimal">
+          <span class="sub">per year, %</span>
+        </div>
+        <div class="fld">
+          <label for="i1_grow">Contribution increase</label>
+          <input type="number" id="i1_grow" value="0" min="0" max="50" step="1" inputmode="decimal">
+          <span class="sub">per year, %</span>
+        </div>
+      </div>
+
+      <p class="chart-note">Enter 0 for the initial amount if you only invest monthly. Contributions go in at the end of each month.</p>
+    </section>
+
+    <section class="card result">
+      <div class="res-head">
+        <p class="cap">After-tax balance · taxable account</p>
+        <div class="amount"><output id="o1_hero" aria-live="polite">—</output></div>
+        <p class="sub" id="o1_sub">—</p>
+        <span class="tier-badge" id="o1_badge">—</span>
+      </div>
+      <div class="res-body">
+        <div class="stats">
+          <div class="stat"><div class="k">Pre-tax balance</div><div class="v" id="o1_s1">—</div></div>
+          <div class="stat"><div class="k">Total contributed</div><div class="v" id="o1_s2">—</div></div>
+          <div class="stat"><div class="k">Growth</div><div class="v" id="o1_s3">—</div></div>
+          <div class="stat key"><div class="k">In today's money</div><div class="v" id="o1_s4">—</div></div>
+        </div>
+
+        <div class="bar" aria-hidden="true"><i class="p" id="o1_barp" style="width:50%"></i><i class="i" id="o1_bari" style="width:50%"></i></div>
+        <div class="legend"><span class="lp" id="o1_legp">Contributions</span><span class="li" id="o1_legi">Growth</span></div>
+
+        <ul class="cmp" id="o1_cmp" aria-label="Account type comparison"></ul>
+        <p class="tip" id="o1_tip"><span class="ico" aria-hidden="true">💡</span><span>Calculating…</span></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">2</span><h2>Growth chart</h2></div>
+      <div class="chart" id="o1_chart"></div>
+      <div class="legend2"><span style="--c:#1b5d8f">Contributions</span><span style="--c:#ffb020">Growth</span><span class="ln" style="--c:#0f7a55">Today's money</span></div>
+      <p class="chart-note">The dashed line is the after-tax balance in today's purchasing power, using your inflation rate. The wider the orange band, the more of the balance comes from compounding rather than your own contributions.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">3</span><h2>Year by year</h2><span class="hint">after tax</span></div>
+      <div class="scroll">
+        <table class="sch" aria-label="Year by year contributions and balance">
+          <thead><tr><th scope="col">Year</th><th scope="col">Contributed</th><th scope="col">Balance</th><th scope="col">After tax</th></tr></thead>
+          <tbody id="o1_tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <!-- ② Goal reverse -->
+  <section class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">1</span><h2>Your goal</h2><span class="hint">USD</span></div>
+
+      <div class="mny-row primary">
+        <label for="i2_goal">Goal amount<small>After tax</small></label>
+        <span class="unit">$</span>
+        <input type="text" id="i2_goal" data-money value="1000000" autocomplete="off">
+      </div>
+
+      <div class="mny-row">
+        <label for="i2_init">Already saved<small>Current balance</small></label>
+        <span class="unit">$</span>
+        <input type="text" id="i2_init" data-money value="10000" autocomplete="off">
+      </div>
+
+      <div class="mny-row">
+        <label for="i2_cur">Investing per month now<small>What you currently put in</small></label>
+        <span class="unit">$</span>
+        <input type="text" id="i2_cur" data-money value="500" autocomplete="off">
+      </div>
+
+      <div class="mny-row">
+        <label for="i2_rate">Expected annual return<small>Nominal, before tax</small></label>
+        <input type="number" id="i2_rate" value="7" min="0" max="100" step="0.1" inputmode="decimal">
+        <span class="unit">%</span>
+      </div>
+
+      <div class="two" style="margin-top:8px">
+        <div class="fld">
+          <label for="i2_years">Years to goal</label>
+          <input type="number" id="i2_years" value="25" min="1" max="60" step="1" inputmode="numeric">
+        </div>
+        <div class="fld">
+          <label for="i2_freq">Compounding</label>
+          <select id="i2_freq">
+            <option value="12" selected>Monthly</option>
+            <option value="4">Quarterly</option>
+            <option value="1">Annually</option>
+          </select>
+        </div>
+      </div>
+      <p class="chart-note">Tax is the 15% long-term capital gains rate on the taxable account. The answer is rounded up to the next $10.</p>
+    </section>
+
+    <section class="card result">
+      <div class="res-head">
+        <p class="cap">Monthly contribution you need · taxable</p>
+        <div class="amount"><output id="o2_hero" aria-live="polite">—</output></div>
+        <p class="sub" id="o2_sub">—</p>
+        <span class="tier-badge" id="o2_badge">—</span>
+      </div>
+      <div class="res-body">
+        <div class="stats">
+          <div class="stat"><div class="k">Total contributed</div><div class="v" id="o2_s1">—</div></div>
+          <div class="stat"><div class="k">Growth needed</div><div class="v" id="o2_s2">—</div></div>
+          <div class="stat"><div class="k">Current plan</div><div class="v" id="o2_s3">—</div></div>
+          <div class="stat key"><div class="k">vs goal</div><div class="v" id="o2_s4">—</div></div>
+        </div>
+        <ul class="cmp" id="o2_cmp" aria-label="Needed and current contributions"></ul>
+        <p class="tip" id="o2_tip"><span class="ico" aria-hidden="true">💡</span><span>Calculating…</span></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">2</span><h2>Two paths to the goal</h2></div>
+      <div class="chart" id="o2_chart"></div>
+      <div class="legend2"><span style="--c:#155e9c">Goal plan</span><span class="ln" style="--c:#6b3fa0">Current plan</span><span class="ln" style="--c:#c0392b">Goal amount</span></div>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">3</span><h2>Year by year</h2><span class="hint">after tax</span></div>
+      <div class="scroll">
+        <table class="sch" aria-label="Year by year plan comparison">
+          <thead><tr><th scope="col">Year</th><th scope="col">Contributed</th><th scope="col">Current plan</th><th scope="col">Goal plan</th></tr></thead>
+          <tbody id="o2_tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <!-- ③ Dividends -->
+  <section class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">1</span><h2>Dividend investment</h2><span class="hint">USD</span></div>
+
+      <div class="mny-row primary">
+        <label for="i3_init">Initial investment<small>What you buy at the start</small></label>
+        <span class="unit">$</span>
+        <input type="text" id="i3_init" data-money value="10000" autocomplete="off">
+      </div>
+
+      <div class="mny-row">
+        <label for="i3_month">Added each month<small>Extra shares bought monthly</small></label>
+        <span class="unit">$</span>
+        <input type="text" id="i3_month" data-money value="500" autocomplete="off">
+      </div>
+
+      <div class="mny-row">
+        <label for="i3_price">Share price now<small>Price of one share or unit</small></label>
+        <span class="unit">$</span>
+        <input type="text" id="i3_price" data-money value="100" autocomplete="off">
+      </div>
+
+      <div class="two" style="margin-top:8px">
+        <div class="fld">
+          <label for="i3_pgrow">Price growth</label>
+          <input type="number" id="i3_pgrow" value="5" min="0" max="50" step="0.1" inputmode="decimal">
+          <span class="sub">per year, %</span>
+        </div>
+        <div class="fld">
+          <label for="i3_yield">Dividend yield</label>
+          <input type="number" id="i3_yield" value="3.5" min="0" max="30" step="0.1" inputmode="decimal">
+          <span class="sub">per year, %</span>
+        </div>
+      </div>
+
+      <div class="two" style="margin-top:8px">
+        <div class="fld">
+          <label for="i3_dgrow">Dividend growth</label>
+          <input type="number" id="i3_dgrow" value="3" min="0" max="50" step="0.1" inputmode="decimal">
+          <span class="sub">per year, %</span>
+        </div>
+        <div class="fld">
+          <label for="i3_tax">Dividend tax</label>
+          <input type="number" id="i3_tax" value="15" min="0" max="100" step="0.1" inputmode="decimal">
+          <span class="sub">%</span>
+        </div>
+      </div>
+
+      <div class="two" style="margin-top:8px">
+        <div class="fld">
+          <label for="i3_years">Years</label>
+          <input type="number" id="i3_years" value="20" min="1" max="60" step="1" inputmode="numeric">
+        </div>
+        <div class="fld">
+          <label for="i3_drip">Dividends</label>
+          <select id="i3_drip">
+            <option value="1" selected>Reinvested</option>
+            <option value="0">Taken as cash</option>
+          </select>
+        </div>
+      </div>
+      <p class="chart-note">The yield is on today's price. Dividends accrue monthly at 1/12 of the annual rate and grow once a year by the rate you enter.</p>
+    </section>
+
+    <section class="card result">
+      <div class="res-head">
+        <p class="cap">Projected portfolio value</p>
+        <div class="amount"><output id="o3_hero" aria-live="polite">—</output></div>
+        <p class="sub" id="o3_sub">—</p>
+        <span class="tier-badge" id="o3_badge">—</span>
+      </div>
+      <div class="res-body">
+        <div class="stats">
+          <div class="stat"><div class="k">Total invested</div><div class="v" id="o3_s1">—</div></div>
+          <div class="stat"><div class="k">Dividends after tax</div><div class="v" id="o3_s2">—</div></div>
+          <div class="stat"><div class="k">Annual income</div><div class="v" id="o3_s3">—</div></div>
+          <div class="stat key"><div class="k">Yield on cost</div><div class="v" id="o3_s4">—</div></div>
+        </div>
+        <ul class="cmp" id="o3_cmp" aria-label="Dividend reinvestment compared with cash"></ul>
+        <p class="tip" id="o3_tip"><span class="ico" aria-hidden="true">💡</span><span>Calculating…</span></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">2</span><h2>Reinvest or take the cash</h2></div>
+      <div class="chart" id="o3_chart"></div>
+      <div class="legend2"><span style="--c:#155e9c">Reinvested</span><span class="ln" style="--c:#6b3fa0">Cash taken</span></div>
+      <p class="chart-note">The cash line includes the dividends you kept in cash, so the two paths compare the total value you end up with.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><span class="step" aria-hidden="true">3</span><h2>Year by year</h2><span class="hint">reinvested</span></div>
+      <div class="scroll">
+        <table class="sch" aria-label="Shares, value and dividends by year">
+          <thead><tr><th scope="col">Year</th><th scope="col">Shares</th><th scope="col">Value</th><th scope="col">Dividends</th><th scope="col">Cumulative</th></tr></thead>
+          <tbody id="o3_tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <section class="card faq" aria-labelledby="h-faq">
+    <div class="card-h"><span class="step" aria-hidden="true">Q</span><h2 id="h-faq">Frequently asked</h2></div>
+    <details>
+      <summary>Is dollar-cost averaging better than a lump sum?</summary>
+      <p>In a market that rises most of the time, a lump sum usually ends up ahead because the money is invested longer. DCA spreads your entry price and removes the risk of investing everything at a peak, which is why it fits people investing out of monthly income. The right answer depends on your cash flow and how you would feel after a 30% drawdown.</p>
+    </details>
+    <details>
+      <summary>What annual return should I assume?</summary>
+      <p>Long-run global equity returns have been roughly 7–10% a year before inflation and fees, but any single 20-year window can be far from that. A planning range of 5–7% is common for a diversified portfolio after inflation. This calculator applies one constant rate, so treat the result as a scenario, not a forecast.</p>
+    </details>
+    <details>
+      <summary>Does it include taxes, fees and inflation?</summary>
+      <p>Taxes and inflation are included: the tax rate you enter is applied to the gain at the end, and the after-tax balance is divided by inflation to show today's purchasing power. Fund expense ratios, advisory fees, trading commissions and state taxes are not deducted, and returns are assumed to be smooth.</p>
+    </details>
+    <details>
+      <summary>How is the required monthly contribution calculated?</summary>
+      <p>It runs the monthly simulation backwards: it finds the monthly amount whose after-tax balance at the end of the period equals your goal, then rounds up to the next $10. Current savings and the tax rate are included, so it is more than a simple annuity formula.</p>
+    </details>
+    <details>
+      <summary>What is DRIP and does reinvesting dividends matter?</summary>
+      <p>DRIP means dividend reinvestment: each dividend buys more shares instead of being paid out as cash. Those extra shares earn their own dividends, so the gap between reinvesting and taking cash widens over time. The third tab shows both paths side by side, after dividend tax.</p>
+    </details>
+    <details>
+      <summary>Are these results financial advice?</summary>
+      <p>No. Every figure is an estimate from the assumptions on the screen. Markets do not deliver a steady rate, and the sequence of returns, fees and taxes can change the outcome substantially. Use it to compare plans, not to predict a balance.</p>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="h-basis">
+    <div class="card-h"><span class="step" aria-hidden="true">i</span><h2 id="h-basis">Method and assumptions</h2></div>
+    <div class="basis">
+      <h3>Monthly compounding</h3>
+      <p>The nominal annual rate is converted to an effective monthly rate that matches your compounding frequency: <code>r_m = (1 + r/n)^(n/12) − 1</code>. Each month the balance is multiplied by <code>(1 + r_m)</code> and the contribution is added at the end.</p>
+      <h3>Tax</h3>
+      <ul>
+        <li><b>Taxable account</b>: long-term capital gains and qualified dividends are taxed at 15% for most filers in 2026 (0% below $49,450 of taxable income for single filers, 20% above $545,500). Tax is applied to the gain at the end.</li>
+        <li><b>Roth IRA / tax-free</b>: growth and qualified withdrawals are not taxed.</li>
+        <li>The 3.8% net investment income tax, state taxes and tax on ordinary dividends are not included.</li>
+      </ul>
+      <h3>Inflation</h3>
+      <p>Real value = after-tax balance ÷ (1 + inflation)^years. The “in today's money” figure uses that value.</p>
+      <h3>Dividends</h3>
+      <p>The yield is applied to the current price and accrued monthly; the dividend per share grows once a year. Tax is withheld when the dividend is paid, so only the after-tax amount is reinvested.</p>
+      <p style="margin-top:10px;color:var(--sub);font-size:12px">Everything runs in your browser and nothing you type is stored or sent. Results are educational estimates, not investment, tax or legal advice.</p>
+    </div>
+  </section>
+
+  <section class="rel" aria-labelledby="h-rel">
+    <h2 id="h-rel">Also useful</h2>
+    <ul class="rellist">
+      <li><a href="/en/loan-payment/"><span class="ico" aria-hidden="true">🏦</span><span><b>Loan &amp; Mortgage Payment Calculator</b><small>Monthly payment and extra-payment savings</small></span><span class="arrow" aria-hidden="true">›</span></a></li>
+      <li><a href="/en/freelance-rate/"><span class="ico" aria-hidden="true">🧑‍💻</span><span><b>Freelance Hourly Rate Calculator</b><small>What to charge for your target income</small></span><span class="arrow" aria-hidden="true">›</span></a></li>
+      <li><a href="/en/compound-interest/"><span class="ico" aria-hidden="true">📈</span><span><b>Simple Compound Interest Calculator</b><small>One balance, one rate, one table</small></span><span class="arrow" aria-hidden="true">›</span></a></li>
+      <li><a href="/en/"><span class="ico" aria-hidden="true">🧮</span><span><b>All English calculators</b><small>Back to the hub</small></span><span class="arrow" aria-hidden="true">›</span></a></li>
+    </ul>
+  </section>
+
+  <section class="card hub" aria-labelledby="h-hub">
+    <h2 id="h-hub">More SmartPick calculators</h2>
+    <p>Compound growth, freelance rates and loan payments in English — plus Korean calculators for 2026 tax, payroll and living costs.</p>
+    <a href="/en/">All English calculators <span aria-hidden="true">→</span></a>
+    <a class="ghost" href="/">한국어 계산기 <span aria-hidden="true">→</span></a>
+  </section>
+
+  <footer class="legal">
+    <p>SmartPick Calculators · <a href="https://blog.naver.com/smartpickkr" target="_blank" rel="noopener">SmartPick Living Lab</a><br>
+    Estimates for information only, not investment advice. Nothing you type leaves your browser.</p>
+  </footer>
+</div>
+
+<script>
+window.CFG = {
+  locale: 'en-US', sym: '$', symPos: 'before', u4: 'k', u8: 'M', u12: 'B', monthStep: 10,
+  primary: 0,
+  scen: [
+    { id: 'taxable', label: 'Taxable account', note: '15% long-term capital gains at the end', kind: 'end', rate: 15 },
+    { id: 'roth', label: 'Roth IRA / tax-free', note: '0% on qualified withdrawals', kind: 'none', rate: 0 }
+  ],
+  T: {
+    sub1: 'After {y} years · {c} contributed',
+    badgeTax: 'Tax on gains {v}',
+    legP: 'Contributions {v}', legI: 'Growth {v}',
+    cmpTax: 'tax {v}', cmpReal: "today's money {v}",
+    tip1zero: 'At 0% the balance is just your contributions — try 5–7% to see compounding at work.',
+    tip1high: 'Pre-tax growth of <b>{g}</b> is more than the {c} you put in. From here, compounding does most of the work.',
+    tip1low: "Pre-tax growth <b>{g}</b>; after tax the balance is <b>{n}</b>, worth <b>{r}</b> in today's money.",
+    chart1aria: 'Year-by-year contributions, growth and inflation-adjusted value',
+    sub2: 'Goal {g} in {y} years',
+    badgeContrib: '{v} contributed',
+    lblNeed: 'Monthly contribution needed', lblNeedSub: 'To reach the goal after tax', lblCur: 'What you invest now', lblDiff: 'Monthly difference',
+    lblWhen: 'Goal reached', when: '{y}y {m}m', whenY: '{y} years', never: 'not within {y} years',
+    tip2already: 'Your current savings already exceed the goal — no extra contribution needed.',
+    tip2short: 'At your current pace you are <b>{v}</b> short. Adding <b>{d}</b> a month closes the gap within {y} years.',
+    tip2over: 'Your current plan ends <b>{v}</b> above the goal, so you could contribute <b>{d}</b> less each month.',
+    goalWord: 'Goal',
+    chart2aria: 'Current plan and goal plan over time',
+    sub3: 'Annual dividend income {d} · yield on cost {y}',
+    badgeMonthly: '{v} a month',
+    lblDrip: 'Dividends reinvested (DRIP)', lblDripSub: 'Each dividend buys more shares', lblCash: 'Dividends taken as cash', lblCashSub: 'Kept aside, not invested',
+    tip3re: 'Reinvesting ends <b>{v}</b> ahead of taking the cash — the extra shares keep earning their own dividends.',
+    tip3cash: 'Taking the cash ends <b>{v}</b> behind reinvesting, in exchange for spendable income along the way.',
+    chart3aria: 'Portfolio value with dividends reinvested versus taken as cash'
+  }
+};
+</script>
+<script>
+(function(){
+"use strict";
+var C = window.CFG || {};
+
+function $(id){ return document.getElementById(id); }
+function txt(id, v){ var e = $(id); if(e) e.textContent = v; }
+function html(id, v){ var e = $(id); if(e) e.innerHTML = v; }
+function val(id){ var e = $(id); if(!e) return 0; var v = parseFloat(String(e.value).replace(/,/g,'')); return isFinite(v) ? v : 0; }
+function yearsOf(id){ return Math.min(Math.max(1, Math.round(val(id))), 60); }
+function num(n, d){
+  n = isFinite(n) ? n : 0;
+  try { return n.toLocaleString(C.locale || 'en-US', {minimumFractionDigits: d || 0, maximumFractionDigits: d || 0}); }
+  catch(e){ return String(Math.round(n)); }
+}
+function money(n){
+  n = Math.round(isFinite(n) ? n : 0);
+  var sign = n < 0 ? '-' : '';
+  var s = num(Math.abs(n));
+  return sign + (C.symPos === 'before' ? C.sym + s : s + C.sym);
+}
+function trimv(v){
+  v = Math.abs(v);
+  if(v >= 100) return String(Math.round(v));
+  if(v >= 10) return String(Math.round(v * 10) / 10);
+  return String(Math.round(v * 100) / 100);
+}
+function compact(n){
+  var a = Math.abs(n), sign = n < 0 ? '-' : '';
+  var pre = (C.symPos === 'before' && !C.compactNoSym) ? C.sym : '';
+  if(C.compactStyle === 'en' || (C.compactStyle !== 'cn' && C.symPos === 'before')){
+    if(a >= 1e9) return sign + pre + trimv(a / 1e9) + 'B';
+    if(a >= 1e6) return sign + pre + trimv(a / 1e6) + 'M';
+    if(a >= 1e3) return sign + pre + trimv(a / 1e3) + 'k';
+    return sign + pre + num(a);
+  }
+  if(a >= 1e12) return sign + pre + trimv(a / 1e12) + C.u12;
+  if(a >= 1e8) return sign + pre + trimv(a / 1e8) + C.u8;
+  if(a >= 1e4) return sign + pre + trimv(a / 1e4) + C.u4;
+  return sign + pre + num(a);
+}
+function T(k, v){
+  var s = (C.T && C.T[k]) || '';
+  if(v){ for(var key in v){ if(v.hasOwnProperty(key)) s = s.split('{' + key + '}').join(v[key]); } }
+  return s;
+}
+function moneyInputVal(e){ return parseFloat(String(e.value).replace(/[^0-9.]/g,'')); }
+function formatMoneyInput(e){
+  var raw = String(e.value).replace(/[^0-9]/g, '');
+  if(raw === ''){ e.value = ''; return; }
+  raw = raw.replace(/^0+(?=\d)/, '');
+  e.value = Number(raw).toLocaleString(C.locale || 'en-US');
+}
+function initMoneyInputs(){
+  var list = document.querySelectorAll('input[data-money]');
+  for(var i = 0; i < list.length; i++){
+    (function(e){
+      e.setAttribute('inputmode', 'numeric');
+      e.addEventListener('focus', function(){ e.value = String(e.value).replace(/[^0-9]/g, ''); });
+      e.addEventListener('blur', function(){ formatMoneyInput(e); });
+      formatMoneyInput(e);
+    })(list[i]);
+  }
+}
+function cmpItem(label, sub, value, meta, key){
+  return '<li' + (key ? ' class="key"' : '') + '><div class="row"><span class="lb">' + label + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="vv">' + value + '</span></div>'
+    + (meta ? '<small class="meta">' + meta + '</small>' : '') + '</li>';
+}
+function el(tag, cls, content){
+  var e = document.createElement(tag);
+  if(cls) e.className = cls;
+  if(content != null) e.innerHTML = content;
+  return e;
+}
+
+/* ---------- core maths ---------- */
+function monthlyRate(annualPct, freq){
+  var n = Math.max(1, freq || 12);
+  var periodic = (annualPct / 100) / n;
+  var effectiveAnnual = Math.pow(1 + periodic, n) - 1;
+  return Math.pow(1 + effectiveAnnual, 1 / 12) - 1;
+}
+function taxOf(scen, pre, contrib){
+  if(!scen || scen.kind === 'none') return 0;
+  var gains = pre - contrib;
+  if(gains <= 0) return 0;
+  return Math.max(0, gains - (scen.exempt || 0)) * (scen.rate / 100);
+}
+function simulate(o){
+  var rm = monthlyRate(o.rate, o.freq || 12);
+  var scen = o.scen || {kind:'none', rate:0};
+  var infl = o.infl || 0;
+  var bal = o.initial, net = o.initial, contrib = o.initial, taxPaid = 0;
+  var rows = [{year:0, contrib:contrib, bal:bal, net:bal, tax:0, real:bal}];
+  var y, m, it, t, mo;
+  for(y = 1; y <= o.years; y++){
+    mo = o.monthly * Math.pow(1 + (o.contribGrowth || 0) / 100, y - 1);
+    for(m = 0; m < 12; m++){
+      it = bal * rm;
+      bal += it;
+      if(scen.kind === 'annual'){
+        t = it * (scen.rate / 100);
+        net += it - t;
+        taxPaid += t;
+      }
+      bal += mo; contrib += mo; net += mo;
+    }
+    if(scen.kind !== 'annual'){
+      net = bal - taxOf(scen, bal, contrib);
+      taxPaid = bal - net;
+    }
+    rows.push({year:y, contrib:contrib, bal:bal, net:net, tax:taxPaid, real:net / Math.pow(1 + infl / 100, y)});
+  }
+  var last = rows[rows.length - 1];
+  return {rows:rows, bal:bal, net:net, tax:taxPaid, contrib:contrib, real:last.real, rm:rm};
+}
+function solveMonthly(o, goal){
+  function finalNet(m){
+    return simulate({initial:o.initial, monthly:m, rate:o.rate, freq:o.freq, years:o.years, scen:o.scen, contribGrowth:0, infl:0}).net;
+  }
+  var hi = Math.max(1, goal / o.years / 12);
+  var guard = 0;
+  while(finalNet(hi) < goal && guard++ < 40) hi *= 2;
+  var lo = 0, mid, i;
+  for(i = 0; i < 70; i++){
+    mid = (lo + hi) / 2;
+    if(finalNet(mid) < goal) lo = mid; else hi = mid;
+  }
+  return hi;
+}
+function monthsToGoal(o, goal){
+  var rm = monthlyRate(o.rate, o.freq || 12), scen = o.scen || {kind:'none', rate:0};
+  var bal = o.initial, net = o.initial, contrib = o.initial, m, it, t;
+  if(net >= goal) return 0;
+  for(m = 1; m <= o.years * 12; m++){
+    it = bal * rm; bal += it;
+    if(scen.kind === 'annual'){ t = it * (scen.rate / 100); net += it - t; }
+    bal += o.monthly; contrib += o.monthly; net += o.monthly;
+    if(scen.kind !== 'annual') net = bal - taxOf(scen, bal, contrib);
+    if(net >= goal) return m;
+  }
+  return null;
+}
+
+/* ---------- chart ---------- */
+function drawChart(el, rows, opt){
+  if(!el) return;
+  var W = 400, H = 250, L = 46, R = 12, TP = 14, B = 26;
+  var pw = W - L - R, ph = H - TP - B;
+  var n = rows.length;
+  if(n < 2){ el.innerHTML = ''; return; }
+  var yrs = rows[n - 1].year || 1;
+  var max = 0, i, s, r;
+  for(i = 0; i < n; i++){
+    r = rows[i];
+    if(opt.stack) for(var a = 0; a < opt.stack.length; a++) max = Math.max(max, r[opt.stack[a][0]] || 0);
+    if(opt.lines) for(var b = 0; b < opt.lines.length; b++) max = Math.max(max, r[opt.lines[b].key] || 0);
+  }
+  if(opt.goal != null) max = Math.max(max, opt.goal);
+  if(!(max > 0)) max = 1;
+  var mag = Math.pow(10, Math.floor(Math.log(max) / Math.LN10));
+  var cands = [1, 2, 2.5, 5, 10], step = mag * 10;
+  for(i = 0; i < cands.length; i++){
+    if(max / (cands[i] * mag) <= 4){ step = cands[i] * mag; break; }
+  }
+  var grids = Math.max(1, Math.ceil(max / step));
+  max = grids * step;
+
+  function X(k){ return L + pw * (k / (n - 1)); }
+  function Y(v){ return TP + ph * (1 - Math.min(Math.max(v, 0), max) / max); }
+  var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + (opt.aria || '') + '" xmlns="http://www.w3.org/2000/svg">';
+  svg += '<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="none"/>';
+
+  for(i = 0; i <= grids; i++){
+    var gy = TP + ph * (1 - i / grids);
+    svg += '<line x1="' + L + '" y1="' + gy.toFixed(1) + '" x2="' + (W - R) + '" y2="' + gy.toFixed(1) + '" stroke="' + (i === 0 ? '#c3d1e0' : '#e7edf5') + '" stroke-width="1"/>';
+    svg += '<text x="' + (L - 6) + '" y="' + (gy + 3).toFixed(1) + '" text-anchor="end" font-size="9" fill="#7b8ea4" font-family="inherit">' + compact(i * step) + '</text>';
+  }
+
+  var ticks = 4, k;
+  for(i = 0; i <= ticks; i++){
+    k = Math.round(yrs * i / ticks);
+    var gx = X(Math.round((n - 1) * i / ticks));
+    var anchor = i === 0 ? 'start' : (i === ticks ? 'end' : 'middle');
+    svg += '<text x="' + gx.toFixed(1) + '" y="' + (H - 8) + '" text-anchor="' + anchor + '" font-size="9" fill="#7b8ea4" font-family="inherit">' + k + '</text>';
+  }
+
+  if(opt.stack){
+    /* area 1: baseline -> first key */
+    var d = 'M' + X(0).toFixed(1) + ' ' + Y(0).toFixed(1) + ' ';
+    for(i = 0; i < n; i++) d += 'L' + X(i).toFixed(1) + ' ' + Y(rows[i][opt.stack[0][0]]).toFixed(1) + ' ';
+    d += 'L' + X(n - 1).toFixed(1) + ' ' + Y(0).toFixed(1) + ' Z';
+    svg += '<path d="' + d + '" fill="' + opt.stack[0][1] + '" fill-opacity=".92"/>';
+    if(opt.stack[1]){
+      var d2 = 'M';
+      for(i = 0; i < n; i++) d2 += (i ? 'L' : '') + X(i).toFixed(1) + ' ' + Y(rows[i][opt.stack[0][0]]).toFixed(1) + ' ';
+      for(i = n - 1; i >= 0; i--) d2 += 'L' + X(i).toFixed(1) + ' ' + Y(rows[i][opt.stack[1][0]]).toFixed(1) + ' ';
+      d2 += 'Z';
+      svg += '<path d="' + d2 + '" fill="' + opt.stack[1][1] + '" fill-opacity=".95"/>';
+    }
+  }
+  if(opt.lines){
+    for(var li = 0; li < opt.lines.length; li++){
+      var ln = opt.lines[li], dp = 'M';
+      for(i = 0; i < n; i++) dp += (i ? 'L' : '') + X(i).toFixed(1) + ' ' + Y(rows[i][ln.key] || 0).toFixed(1) + ' ';
+      svg += '<path d="' + dp + '" fill="none" stroke="' + ln.color + '" stroke-width="' + (ln.width || 2) + '"' + (ln.dash ? ' stroke-dasharray="' + ln.dash + '"' : '') + ' stroke-linecap="round" stroke-linejoin="round"/>';
+    }
+  }
+  if(opt.goal != null && opt.goal > 0 && opt.goal <= max){
+    var gy2 = Y(opt.goal);
+    svg += '<line x1="' + L + '" y1="' + gy2.toFixed(1) + '" x2="' + (W - R) + '" y2="' + gy2.toFixed(1) + '" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="6 4"/>';
+    svg += '<text x="' + (W - R) + '" y="' + (gy2 - 4).toFixed(1) + '" text-anchor="end" font-size="9" font-weight="700" fill="#c0392b" font-family="inherit">' + (opt.goalLabel || '') + ' ' + compact(opt.goal) + '</text>';
+  }
+  svg += '</svg>';
+  el.innerHTML = svg;
+}
+
+/* ---------- tab 1 ---------- */
+function calc1(){
+  var sc = C.scen[C.primary || 0];
+  var o = {
+    initial: Math.max(0, val('i1_init')), monthly: Math.max(0, val('i1_month')),
+    rate: Math.max(0, val('i1_rate')), freq: val('i1_freq') || 12,
+    years: yearsOf('i1_years'), infl: Math.max(0, val('i1_infl')),
+    contribGrowth: val('i1_grow'), scen: sc
+  };
+  var r = simulate(o);
+  if(C.T && C.T.cap1) txt('o1_cap', T('cap1', {y:o.years}));
+  txt('o1_hero', money(r.net));
+  txt('o1_sub', T('sub1', {y:o.years, c:money(r.contrib), n:num(o.years)}));
+  if(C.badgeType === 'multiple'){
+    txt('o1_badge', T('badgeMult', {v:num(r.contrib > 0 ? r.net / r.contrib : 0, 2)}));
+  } else {
+    txt('o1_badge', T('badgeTax', {v:money(r.tax)}));
+  }
+  txt('o1_s1', money(r.bal));
+  txt('o1_s2', money(r.contrib));
+  txt('o1_s3', money(r.bal - r.contrib));
+  txt('o1_s4', money(r.real));
+
+  var pPct = r.net > 0 ? r.contrib / r.net * 100 : 100;
+  pPct = Math.min(100, Math.max(0, pPct));
+  var bp = $('o1_barp'), bi = $('o1_bari');
+  if(bp) bp.style.width = pPct.toFixed(1) + '%';
+  if(bi) bi.style.width = (100 - pPct).toFixed(1) + '%';
+  txt('o1_legp', T('legP', {v:Math.round(pPct) + '%'}));
+  txt('o1_legi', T('legI', {v:Math.round(100 - pPct) + '%'}));
+
+  var lump = null;
+  if(C.lumpCompare){
+    lump = simulate({initial:r.contrib, monthly:0, rate:o.rate, freq:o.freq, years:o.years, infl:o.infl, contribGrowth:0, scen:sc});
+  }
+  var cmp = '', results = [];
+  for(var i = 0; i < C.scen.length; i++){
+    var s = C.scen[i];
+    var sr = simulate({initial:o.initial, monthly:o.monthly, rate:o.rate, freq:o.freq, years:o.years, infl:o.infl, contribGrowth:o.contribGrowth, scen:s});
+    results.push({id:s.id, net:sr.net, tax:sr.tax, real:sr.real});
+    var meta = [s.note, sr.tax > 0 ? T('cmpTax', {v:money(sr.tax)}) : '', T('cmpReal', {v:money(sr.real)})];
+    cmp += cmpItem(s.label, '', money(sr.net), meta.filter(function(x){ return !!x; }).join(' · '), i === (C.primary || 0));
+  }
+  window.CMP_RESULTS = results;
+  if(lump){
+    cmp += cmpItem(T('lumpLabel', {}), '', money(lump.net), T('lumpMeta', {v:money(Math.abs(lump.net - r.net)), s:T(lump.net >= r.net ? 'more' : 'less', {})}), false);
+  }
+  html('o1_cmp', cmp);
+
+  if(o.rate <= 0){
+    html('o1_tip', '<span class="ico" aria-hidden="true">💡</span><span>' + T('tip1zero', {}) + '</span>');
+  } else if(r.bal - r.contrib > r.contrib){
+    html('o1_tip', '<span class="ico" aria-hidden="true">💡</span><span>' + T('tip1high', {g:money(r.bal - r.contrib), c:money(r.contrib)}) + '</span>');
+  } else {
+    html('o1_tip', '<span class="ico" aria-hidden="true">💡</span><span>' + T('tip1low', {g:money(r.bal - r.contrib), n:money(r.net), r:money(r.real)}) + '</span>');
+  }
+
+  var tbody = '';
+  for(var j = 1; j < r.rows.length; j++){
+    var row = r.rows[j];
+    var c4 = C.table1 === 'real' ? row.real : row.net;
+    tbody += '<tr><td>' + row.year + '</td><td>' + money(row.contrib) + '</td><td>' + money(row.bal) + '</td><td><b>' + money(c4) + '</b></td></tr>';
+  }
+  html('o1_tbody', tbody);
+
+  var crows = r.rows;
+  if(lump){
+    crows = r.rows.map(function(row, i){ return {year:row.year, contrib:row.contrib, bal:row.bal, real:row.real, lump:lump.rows[i].net}; });
+  }
+  var lines = [{key:'real', color:'#0f7a55', dash:'5 4', width:1.8}];
+  if(lump) lines.push({key:'lump', color:'#6b3fa0', dash:'2 4', width:1.8});
+  drawChart($('o1_chart'), crows, {
+    stack: [['contrib', '#1b5d8f'], ['bal', '#ffb020']],
+    lines: lines,
+    aria: T('chart1aria', {})
+  });
+
+  if(window.PAGE_HOOK) window.PAGE_HOOK('invest', {o:o, r:r});
+}
+
+/* ---------- tab 2 ---------- */
+function calc2(){
+  var sc = C.scen[C.primary || 0];
+  var o = {
+    initial: Math.max(0, val('i2_init')), monthly: 0,
+    rate: Math.max(0, val('i2_rate')), freq: val('i2_freq') || 12,
+    years: yearsOf('i2_years'), scen: sc
+  };
+  var goal = Math.max(1, val('i2_goal'));
+  var cur = Math.max(0, val('i2_cur'));
+  var stepUnit = C.monthStep || 1;
+  var raw = solveMonthly(o, goal);
+  var req = raw < stepUnit ? 0 : Math.ceil(raw / stepUnit) * stepUnit;
+  var plan = simulate({initial:o.initial, monthly:req, rate:o.rate, freq:o.freq, years:o.years, scen:sc, infl:0});
+  var curPlan = simulate({initial:o.initial, monthly:cur, rate:o.rate, freq:o.freq, years:o.years, scen:sc, infl:0});
+  var gap = goal - curPlan.net;
+
+  txt('o2_hero', money(req));
+  txt('o2_sub', T('sub2', {g:money(goal), y:o.years}));
+  txt('o2_badge', T('badgeContrib', {v:money(plan.contrib)}));
+  txt('o2_s1', money(plan.contrib));
+  txt('o2_s2', money(Math.max(0, goal - plan.contrib)));
+  txt('o2_s3', money(curPlan.net));
+  txt('o2_s4', (gap > 0 ? '−' : '+') + money(Math.abs(gap)));
+
+  var m = monthsToGoal({initial:o.initial, monthly:cur, rate:o.rate, freq:o.freq, years:o.years, scen:sc}, goal);
+  var whenTxt = m === null ? T('never', {y:o.years}) : (m % 12 === 0 ? T('whenY', {y:m / 12}) : T('when', {y:Math.floor(m / 12), m:m % 12}));
+  var cmp = '';
+  cmp += cmpItem(T('lblNeed', {}), '', money(req), T('lblNeedSub', {}), true);
+  cmp += cmpItem(T('lblCur', {}), '', money(cur), '', false);
+  cmp += cmpItem(T('lblDiff', {}), '', (req - cur >= 0 ? '+' : '-') + money(Math.abs(req - cur)), '', false);
+  cmp += cmpItem(T('lblWhen', {}), '', whenTxt, '', false);
+  html('o2_cmp', cmp);
+
+  if(req === 0){
+    html('o2_tip', '<span class="ico" aria-hidden="true">✅</span><span>' + T('tip2already', {}) + '</span>');
+  } else if(gap > 0){
+    var extra = req - cur;
+    html('o2_tip', '<span class="ico" aria-hidden="true">💡</span><span>' + T('tip2short', {v:money(gap), d:money(extra), y:o.years}) + '</span>');
+  } else {
+    html('o2_tip', '<span class="ico" aria-hidden="true">✅</span><span>' + T('tip2over', {v:money(-gap), d:money(Math.max(0, cur - req))}) + '</span>');
+  }
+
+  var tbody = '';
+  for(var j = 1; j < plan.rows.length; j++){
+    tbody += '<tr><td>' + plan.rows[j].year + '</td><td>' + money(plan.rows[j].contrib) + '</td><td>' + money(curPlan.rows[j].net) + '</td><td><b>' + money(plan.rows[j].net) + '</b></td></tr>';
+  }
+  html('o2_tbody', tbody);
+
+  var rows = plan.rows.map(function(r, i){ return {year:r.year, req:r.net, cur:curPlan.rows[i].net}; });
+  drawChart($('o2_chart'), rows, {
+    lines: [{key:'req', color:'#155e9c', width:2.2}, {key:'cur', color:'#6b3fa0', dash:'5 4', width:1.9}],
+    goal: goal, goalLabel: T('goalWord', {}),
+    aria: T('chart2aria', {})
+  });
+}
+
+/* ---------- tab 3 ---------- */
+function dripSim(o, reinvest){
+  var price = o.price, g = o.priceGrowth / 100;
+  var gm = Math.pow(1 + g, 1 / 12) - 1;
+  var shares = o.initial / price;
+  var contributed = o.initial, cash = 0, cumDiv = 0, cumTax = 0;
+  var dps = price * (o.yieldPct / 100);
+  var rows = [{year:0, shares:shares, price:price, value:o.initial, divYear:0, cumDiv:0, total:o.initial}];
+  for(var y = 1; y <= o.years; y++){
+    var divYear = 0;
+    for(var m = 0; m < 12; m++){
+      price *= (1 + gm);
+      var d = shares * dps / 12;
+      var t = d * (o.divTax / 100);
+      cumDiv += d; cumTax += t; divYear += d;
+      if(reinvest) shares += (d - t) / price; else cash += (d - t);
+      shares += o.monthly / price;
+      contributed += o.monthly;
+    }
+    dps *= (1 + o.divGrowth / 100);
+    var value = shares * price;
+    rows.push({year:y, shares:shares, price:price, value:value, divYear:divYear, cumDiv:cumDiv, total:value + cash});
+  }
+  var value = shares * price;
+  var last = rows[rows.length - 1];
+  return {rows:rows, shares:shares, price:price, value:value, cash:cash, total:value + cash, contrib:contributed, cumDiv:cumDiv, cumTax:cumTax, annualDiv:last.divYear, dps:dps};
+}
+function calc3(){
+  var o = {
+    initial: Math.max(0, val('i3_init')), monthly: Math.max(0, val('i3_month')), price: Math.max(0.0001, val('i3_price')),
+    priceGrowth: val('i3_pgrow'), yieldPct: val('i3_yield'), divGrowth: val('i3_dgrow'),
+    years: yearsOf('i3_years'), divTax: Math.max(0, Math.min(100, val('i3_tax')))
+  };
+  var box = $('i3_drip');
+  var rein = box ? (box.type === 'checkbox' ? box.checked : box.value === '1') : true;
+  var a = dripSim(o, true), b = dripSim(o, false);
+  var chosen = rein ? a : b;
+  var annualNet = chosen.annualDiv * (1 - o.divTax / 100);
+  var yoc = chosen.contrib > 0 ? annualNet / chosen.contrib * 100 : 0;
+
+  txt('o3_hero', money(chosen.total));
+  txt('o3_sub', T('sub3', {d:money(annualNet), y:num(yoc, 1) + '%'}));
+  txt('o3_badge', T('badgeMonthly', {v:money(annualNet / 12)}));
+  txt('o3_s1', money(chosen.contrib));
+  txt('o3_s2', money(chosen.cumDiv - chosen.cumTax));
+  txt('o3_s3', money(annualNet));
+  txt('o3_s4', num(yoc, 1) + '%');
+
+  var diff = a.total - b.total;
+  var cmp = '';
+  cmp += cmpItem(T('lblDrip', {}), '', money(a.total), T('lblDripSub', {}), rein);
+  cmp += cmpItem(T('lblCash', {}), '', money(b.total), T('lblCashSub', {}), !rein);
+  html('o3_cmp', cmp);
+
+  if(diff >= 0){
+    html('o3_tip', '<span class="ico" aria-hidden="true">💡</span><span>' + T('tip3re', {v:money(diff)}) + '</span>');
+  } else {
+    html('o3_tip', '<span class="ico" aria-hidden="true">💡</span><span>' + T('tip3cash', {v:money(-diff)}) + '</span>');
+  }
+
+  var tbody = '';
+  for(var j = 1; j < a.rows.length; j++){
+    var r = a.rows[j];
+    tbody += '<tr><td>' + r.year + '</td><td>' + num(r.shares, 1) + '</td><td>' + money(r.value) + '</td><td>' + money(r.divYear) + '</td><td><b>' + money(r.cumDiv) + '</b></td></tr>';
+  }
+  html('o3_tbody', tbody);
+
+  var rows = a.rows.map(function(r, i){ return {year:r.year, rein:r.total, cash:b.rows[i].total, div:r.cumDiv}; });
+  drawChart($('o3_chart'), rows, {
+    lines: [{key:'rein', color:'#155e9c', width:2.2}, {key:'cash', color:'#6b3fa0', dash:'5 4', width:1.9}],
+    aria: T('chart3aria', {})
+  });
+}
+
+/* ---------- tabs ---------- */
+function selectTab(btn){
+  var id = btn.getAttribute('data-panel');
+  var buttons = document.querySelectorAll('.tabs [role="tab"]');
+  for(var i = 0; i < buttons.length; i++){
+    var b = buttons[i];
+    var on = b === btn;
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+    b.tabIndex = on ? 0 : -1;
+  }
+  var panels = document.querySelectorAll('.panel');
+  for(var j = 0; j < panels.length; j++){
+    panels[j].hidden = (panels[j].id !== id);
+  }
+  if(window.PAGE_HOOK) window.PAGE_HOOK('tab', {id:id});
+}
+function initTabs(){
+  var buttons = document.querySelectorAll('.tabs [role="tab"]');
+  for(var i = 0; i < buttons.length; i++){
+    buttons[i].addEventListener('click', function(){ selectTab(this); });
+    buttons[i].addEventListener('keydown', function(e){
+      var list = Array.prototype.slice.call(document.querySelectorAll('.tabs [role="tab"]'));
+      var idx = list.indexOf(this);
+      if(e.key === 'ArrowRight' || e.key === 'ArrowLeft'){
+        e.preventDefault();
+        var next = list[(idx + (e.key === 'ArrowRight' ? 1 : list.length - 1)) % list.length];
+        selectTab(next); next.focus();
+      }
+    });
+  }
+}
+function bind(ids, fn){
+  for(var i = 0; i < ids.length; i++){
+    var e = $(ids[i]);
+    if(!e) continue;
+    e.addEventListener('input', fn);
+    e.addEventListener('change', fn);
+  }
+}
+window.CALC = { money: money, num: num, compact: compact };
+window.recalc = function(){ calc1(); calc2(); calc3(); };
+
+document.addEventListener('DOMContentLoaded', function(){
+  initTabs();
+  initMoneyInputs();
+  bind(['i1_init','i1_month','i1_rate','i1_freq','i1_years','i1_infl','i1_grow'], calc1);
+  bind(['i2_goal','i2_init','i2_cur','i2_years','i2_rate','i2_freq'], calc2);
+  bind(['i3_init','i3_month','i3_price','i3_pgrow','i3_yield','i3_dgrow','i3_years','i3_tax','i3_drip'], calc3);
+  calc1(); calc2(); calc3();
+});
+})();
+</script>
+</body>
+</html>
